@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Creative Strategy – PORTFOLIO 2027</title>
+<meta name="description" content="Strategi kreatif dan arahan visual untuk kampanye, acara, dan brand.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;800&family=Zen+Kaku+Gothic+New:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header><div class="wrap">
+<strong><a href="index.html">PORTFOLIO 2027</a></strong>
+<nav aria-label="Navigasi utama"><a href="index.html">Intro</a><a href="creative-strategy.html" aria-current="page">Creative Strategy</a><a href="gallery.html">Gallery</a><a href="content-lead.html">Content Lead</a><a href="index.html#kontak">Kontak</a></nav>
+<button type="button" id="theme-toggle" class="theme-btn" aria-label="Ganti ke mode gelap"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9L7 7M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><span class="knob" aria-hidden="true"></span></button>
+</div></header>
+<main><div class="wrap">
+<div class="pagehead">
+<h1>Creative Strategy</h1>
+<p class="lead">Strategi kreatif dan arahan visual untuk kampanye, acara, dan brand.</p>
+</div>
+<!-- GANTI: pengalaman kerjamu di bidang ini -->
+<section id="pengalaman">
+<h2>Pengalaman <span class="jp" aria-hidden="true">経歴</span></h2>
+<article class="exp"><div><h3>Creative Strategist, Nama Agensi</h3><p>Mengembangkan konsep kampanye dan arahan visual, dari ide awal sampai hasil akhir bersama tim desain.</p></div><div class="yr">2023 sampai sekarang</div></article>
+<article class="exp"><div><h3>Junior Creative, Nama Studio</h3><p>Membantu riset, moodboard, dan eksekusi desain untuk kampanye brand dan acara.</p></div><div class="yr">2021 sampai 2023</div></article>
+</section>
+<!--
+  GANTI: karya-karyamu.
+  Simpan gambar di folder "images", lalu ganti isi <div class="art"> dengan:
+  <img src="images/nama-file.jpg" alt="Deskripsi singkat karya" loading="lazy">
+  Blok warna hanya contoh dan otomatis hilang saat ada gambar.
+-->
+<section id="karya">
+<h2>Karya <span class="jp" aria-hidden="true">作品</span></h2>
+<div class="grid">
+<a class="tile w7" href="#"><div class="art" style="--ratio:4/3;--c:#1d4aa5;--s:#c83c1c;--t:#ece3d0;--r:50%;--r2:0"></div><div class="cap"><h3>Peluncuran Kopi Senja</h3><span>Konsep kampanye, 2026</span></div></a>
+<a class="tile w5" href="#"><div class="art" style="--ratio:5/6;--c:#c83c1c;--s:#1b1a17;--t:#ece3d0;--r:0;--r2:50%"></div><div class="cap"><h3>Pameran Seni Kota</h3><span>Arahan visual, 2026</span></div></a>
+<a class="tile w4" href="#"><div class="art" style="--ratio:4/5;--c:#ece3d0;--s:#1d4aa5;--t:#c83c1c;--r:50%;--r2:50%"></div><div class="cap"><h3>Pop-up Store Teh Nusantara</h3><span>Desain acara, 2025</span></div></a>
+<a class="tile w4" href="#"><div class="art" style="--ratio:4/5;--c:#1b1a17;--s:#ece3d0;--t:#c83c1c;--r:50% 50% 0 0;--r2:0"></div><div class="cap"><h3>Seri Poster Wayang Modern</h3><span>Konsep visual, 2025</span></div></a>
+<a class="tile w4" href="#"><div class="art" style="--ratio:4/5;--c:#d9ccb0;--s:#1d4aa5;--t:#1b1a17;--r:0;--r2:0"></div><div class="cap"><h3>Lookbook Koleksi Lebaran</h3><span>Arahan visual, 2024</span></div></a>
+</div>
+</section>
+<!-- GANTI: email dan akun sosialmu -->
+<section id="kontak">
+<h2>Kontak <span class="jp" aria-hidden="true">連絡先</span></h2>
+<a class="mail" href="mailto:randyvasela@gmail.com">randyvasela@gmail.com</a>
+<ul class="social">
+<li><a href="https://www.behance.net/randyvaselaa">Behance</a></li>
+<li><a href="https://www.instagram.com/randyvasela/">Instagram</a></li>
+<li><a href="https://www.linkedin.com/in/randyvaselaa/">LinkedIn</a></li>
+</ul>
+</section>
+</div></main>
+<footer><div class="wrap">© 2026 PORTFOLIO RANDY VASELA</div></footer>
+<script>
+(function(){var b=document.getElementById('theme-toggle');if(!b)return;
+var r=document.documentElement,m=matchMedia('(prefers-color-scheme: dark)');
+function cur(){return r.dataset.theme||(m.matches?'dark':'light')}
+function sync(){var d=cur()==='dark';b.dataset.mode=d?'dark':'light';b.setAttribute('aria-label',d?'Ganti ke mode terang':'Ganti ke mode gelap')}
+b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}sync()});
+if(m.addEventListener)m.addEventListener('change',sync);
+sync();requestAnimationFrame(function(){requestAnimationFrame(function(){b.classList.add('ready')})})})();
+</script>
+</body>
+</html>
