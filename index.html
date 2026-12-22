@@ -9,23 +9,23 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;800&family=Zen+Kaku+Gothic+New:wght@700&family=Dela+Gothic+One&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
 <header><div class="wrap">
-<strong><a href="index.html">PORTFOLIO 2027</a></strong>
-<nav aria-label="Navigasi utama"><a href="index.html" aria-current="page">Intro</a><a href="creative-strategy.html">Creative Strategy</a><a href="gallery.html">Gallery</a><a href="content-lead.html">Content Lead</a><a href="index.html#kontak">Kontak</a></nav>
+<strong class="anim" style="--i:0"><a href="index.html">PORTFOLIO 2027</a></strong>
+<nav aria-label="Navigasi utama"><a class="anim" style="--i:1" href="index.html" aria-current="page">Intro</a><a class="anim" style="--i:2" href="creative-strategy.html">Creative Strategy</a><a class="anim" style="--i:3" href="gallery.html">Gallery</a><a class="anim" style="--i:4" href="content-lead.html">Content Lead</a><a class="anim" style="--i:5" href="index.html#kontak">Kontak</a></nav>
 <button type="button" id="theme-toggle" class="theme-btn" aria-label="Ganti ke mode gelap"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9L7 7M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><span class="knob" aria-hidden="true"></span></button>
 </div></header>
 <main><div class="wrap">
 <!-- GANTI: nama dan kalimat perkenalan -->
 <div class="hero">
 <div class="hero-text">
-<h1>RANDY VASELA</h1>
-<p class="lead">Pengalaman bidang kreatif profesional selama 5 tahun, sering terlibat dalam proyek bisnis internal. Kontribusi terarah untuk perkembangan bisnis. Tertarik pada perusahaan yang memahami suatu karya, dan pola kerja yang maju.</p>
-<div class="actions"><a class="btn primary" href="#profesi">Lihat profesi</a><a class="btn" href="mailto:randyvasela@gmail.com">Hubungi saya</a></div>
+<h1 class="anim" style="--i:3">RANDY VASELA</h1>
+<p class="lead anim" style="--i:5">Pengalaman bidang kreatif profesional selama 5 tahun, sering terlibat dalam proyek bisnis internal. Kontribusi terarah untuk perkembangan bisnis. Tertarik pada perusahaan yang memahami suatu karya, dan pola kerja yang maju.</p>
+<div class="actions anim" style="--i:6"><a class="btn primary" href="#profesi">Lihat profesi</a><a class="btn" href="mailto:randyvasela@gmail.com">Hubungi saya</a></div>
 </div>
-<div class="mark"><img src="images/portrait.webp" alt="Ilustrasi potret Randy Vasela" width="900" height="1557" fetchpriority="high"><b lang="ja" aria-hidden="true">作品集</b></div>
+<div class="mark"><span class="disc anim anim-pop" style="--i:2"></span><img class="anim anim-rise" style="--i:4" src="images/portrait.webp" alt="Ilustrasi potret Randy Vasela" width="900" height="1557" fetchpriority="high"><b class="anim" style="--i:5" lang="ja" aria-hidden="true">作品集</b></div>
 </div>
 <section id="profesi">
 <h2>Profesi <span class="jp" aria-hidden="true">職業</span></h2>
@@ -74,6 +74,42 @@ function sync(){var d=cur()==='dark';b.dataset.mode=d?'dark':'light';b.setAttrib
 b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}sync()});
 if(m.addEventListener)m.addEventListener('change',sync);
 sync();requestAnimationFrame(function(){requestAnimationFrame(function(){b.classList.add('ready')})})})();
+</script>
+<script>
+(function(){
+if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var hero=document.querySelector('.hero'),head=document.querySelector('header');
+if(!hero||!head)return;
+var hEls=[].slice.call(hero.querySelectorAll('.anim')),bEls=[].slice.call(head.querySelectorAll('.anim'));
+var hs='',bs='',busy=0,visible=true,mx=null,my=null,raf=0,items=[];
+function set(els,s){els.forEach(function(e){e.classList.toggle('is-in',s==='in');e.classList.toggle('is-out',s==='out')})}
+function check(){busy=0;
+ var r=hero.getBoundingClientRect(),vh=innerHeight,v=Math.max(0,Math.min(r.bottom,vh)-Math.max(r.top,0)),f=v/Math.min(r.height,vh),n=hs;
+ if(f>=.6)n='in';else if(f<=.35)n=r.top<0?'out':'';
+ if(n!==hs){hs=n;set(hEls,n)}
+ visible=f>0;
+ var m=head.getBoundingClientRect().bottom>8?'in':'out';
+ if(m!==bs){bs=m;set(bEls,m)}
+ if(mx!==null)kick()}
+function onScroll(){if(!busy)busy=requestAnimationFrame(check)}
+function kick(){if(!raf&&items.length)raf=requestAnimationFrame(tick)}
+function tick(){raf=0;var moving=false;
+ items.forEach(function(it){
+  var r=it.el.getBoundingClientRect(),cx=r.left+r.width/2-it.x,cy=r.top+r.height/2-it.y,tx=0,ty=0;
+  if(mx!==null&&visible){var dx=cx-mx,dy=cy-my,d=Math.hypot(dx,dy)||1,k=Math.max(0,1-d/it.r);tx=dx/d*it.s*k;ty=dy/d*it.s*k}
+  it.x+=(tx-it.x)*.12;it.y+=(ty-it.y)*.12;
+  if(Math.abs(tx-it.x)>.05||Math.abs(ty-it.y)>.05)moving=true;
+  it.el.style.transform='translate3d('+it.x.toFixed(2)+'px,'+it.y.toFixed(2)+'px,0)'});
+ if(moving)raf=requestAnimationFrame(tick)}
+if(matchMedia('(hover: hover) and (pointer: fine)').matches){
+ items=[{el:hero.querySelector('.disc'),s:40,r:520,x:0,y:0},{el:hero.querySelector('h1'),s:18,r:620,x:0,y:0}].filter(function(i){return i.el});
+ addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;kick()},{passive:true});
+ document.documentElement.addEventListener('mouseleave',function(){mx=null;kick()});
+}
+var img=hero.querySelector('img'),ready=img&&img.decode?img.decode().catch(function(){}):Promise.resolve();
+Promise.race([ready,new Promise(function(r){setTimeout(r,1200)})]).then(function(){requestAnimationFrame(function(){requestAnimationFrame(check)})});
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
+})();
 </script>
 </body>
 </html>
