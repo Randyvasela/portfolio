@@ -129,12 +129,8 @@ main{overflow-x:clip}
 .unit:focus-visible{outline:0}
 .row:hover .track,.row:focus-within .track{animation-play-state:paused}
 @keyframes run{to{transform:translateX(-50%)}}
-.js .row.wipe::after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;background:var(--ink);transform-origin:right;transform:scaleX(1);transition:transform .8s cubic-bezier(.7,0,.2,1)}
-.js .row.wipe.is-in::after{transform:scaleX(0);transition-delay:calc(var(--i,0)*120ms)}
-.js .row.wipe.is-out::after{transform-origin:left;transform:scaleX(1)}
 @media (max-width:720px){.unit{padding:1rem 1.5rem;gap:1rem}}
 @media (prefers-reduced-motion:reduce){
- .js .row.wipe::after{display:none}
  .track{animation:none;width:auto}
  .group:nth-child(2),.unit:nth-child(n+2){display:none}
 }
@@ -158,7 +154,7 @@ main{overflow-x:clip}
 .toolgrid strong{display:block;font-weight:800;line-height:1.25}
 .toolgrid small{display:block;color:var(--muted);font-size:.85rem;line-height:1.4}
 .logos{display:grid;grid-template-columns:repeat(5,1fr);gap:.75rem}
-.logos li{display:grid;place-items:center;aspect-ratio:3/2;border:1px solid var(--ink);color:var(--muted);font-size:.85rem;font-weight:800;text-align:center;padding:.5rem}
+.logos li{display:grid;place-items:center;aspect-ratio:3/2;color:var(--muted);font-size:.85rem;font-weight:800;text-align:center;padding:.5rem}
 .logos img{max-width:72%;max-height:60%;object-fit:contain;filter:grayscale(1)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .logos img{filter:grayscale(1) invert(1)}}
 :root[data-theme="dark"] .logos img{filter:grayscale(1) invert(1)}
@@ -175,28 +171,22 @@ main{overflow-x:clip}
 #kontak.contact{position:relative;overflow:hidden;margin-inline:calc(50% - 50vw);padding:clamp(3.5rem,9vw,6.5rem) calc(50vw - 50%);border-top:0;background:var(--brand-blue);color:var(--brand-white);--pencil:#ff5a3c}
 #kontak.contact h2{margin-bottom:2.5rem}
 #kontak.contact .jp{color:var(--brand-white);border-color:var(--brand-white)}
-#kontak.contact>:not(.waves){position:relative;z-index:1}
-.c-mail{font:400 clamp(1.25rem,4.5vw,3rem)/1.2 var(--head);word-break:break-word}
+#kontak.contact>*{position:relative}
+.c-mail{display:inline-block;font:400 clamp(1.25rem,4.5vw,3rem)/1.2 var(--head);word-break:break-word;text-decoration:none}
+.c-mail:hover{text-decoration:underline;text-decoration-color:var(--pencil);text-decoration-thickness:3px;text-underline-offset:.15em}
 .c-social{display:flex;flex-wrap:wrap;gap:1.75rem 2.75rem;margin:2.5rem 0 0;padding:0;list-style:none}
-.c-link{font-size:1.25rem;font-weight:500}
+.pencil.c-link{display:inline-flex;align-items:center;gap:.6em;font-size:1.25rem;font-weight:500}
+.c-link svg{width:1.3em;height:1.3em;flex:none}
 .pencil{position:relative;display:inline-block;padding:.3em .6em;margin:-.3em -.6em;color:inherit;text-decoration:none}
 .pencil .loop{position:absolute;left:-.3em;top:-.2em;width:calc(100% + .6em);height:calc(100% + .4em);overflow:visible;pointer-events:none}
 .pencil .loop path{fill:none;stroke:var(--pencil);stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:1;stroke-dashoffset:1}
 .pencil .p1{stroke-width:3}
 .pencil .p2{stroke-width:1.6;opacity:.65}
 
-.c-mail .loop{left:-.9em;top:-.4em;width:calc(100% + 1.5em);height:calc(100% + .8em)}
 @keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
 @keyframes draw2{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-.pencil.is-in .p1{animation:draw 1s cubic-bezier(.5,0,.2,1) .5s both}
-.pencil.is-in .p2{animation:draw 1s cubic-bezier(.5,0,.2,1) .85s both}
-.pencil:hover .p1{animation:draw2 .8s cubic-bezier(.5,0,.2,1) both}
-.pencil:hover .p2{animation:draw2 .8s cubic-bezier(.5,0,.2,1) .2s both}
-:root:not(.js) .pencil .loop path{stroke-dashoffset:0}
-.waves{position:absolute;right:0;bottom:0;width:min(50vw,540px);height:min(34vw,320px);overflow:hidden;pointer-events:none;-webkit-mask-image:radial-gradient(ellipse at 100% 100%,#000 42%,transparent 76%);mask-image:radial-gradient(ellipse at 100% 100%,#000 42%,transparent 76%)}
-.waves .sea{position:absolute;right:-300px;bottom:-140px;width:1000px;height:520px;transform:rotate(-14deg);transform-origin:100% 100%}
-.waves img{display:block;width:100%;height:100%;animation:flow 14s linear infinite}
-@keyframes flow{from{transform:translateX(-100px)}to{transform:translateX(0)}}
-@media (prefers-reduced-motion:reduce){.waves img{animation:none}.pencil .loop path{stroke-dashoffset:0!important;animation:none!important}}
+.pencil:hover .p1,.pencil:focus-visible .p1{animation:draw2 .8s cubic-bezier(.5,0,.2,1) both}
+.pencil:hover .p2,.pencil:focus-visible .p2{animation:draw2 .8s cubic-bezier(.5,0,.2,1) .2s both}
+@media (prefers-reduced-motion:reduce){.pencil:hover .loop path,.pencil:focus-visible .loop path{animation:none!important;stroke-dashoffset:0}}
 @media (max-width:900px){.logos{grid-template-columns:repeat(3,1fr)}.toolgrid{grid-template-columns:repeat(2,1fr)}}
-@media (max-width:560px){.logos{grid-template-columns:repeat(2,1fr)}.toolgrid{grid-template-columns:1fr}.waves{width:86vw;height:46vw}#kontak.contact{padding-bottom:calc(46vw + 2rem)}.c-social{gap:1.5rem 2rem}}
+@media (max-width:560px){.logos{grid-template-columns:repeat(2,1fr)}.toolgrid{grid-template-columns:1fr}.c-social{gap:1.5rem 2rem}}
