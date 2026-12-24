@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Content Strategy – PORTFOLIO 2027</title>
+<meta name="description" content="Memimpin perencanaan dan produksi konten media sosial dan video pendek.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;800&family=Zen+Kaku+Gothic+New:wght@700&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<header><div class="wrap">
+<strong><a href="index.html">PORTFOLIO 2027</a></strong>
+<nav aria-label="Navigasi utama"><a href="index.html">Intro</a><a href="gallery.html">Graphic Designer</a><a href="creative-strategy.html">Creative Designer</a><a href="content-lead.html" aria-current="page">Content Strategy</a><a href="index.html#kontak">Kontak</a></nav>
+<button type="button" id="theme-toggle" class="theme-btn" aria-label="Ganti ke mode gelap"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9L7 7M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><span class="knob" aria-hidden="true"></span></button>
+</div></header>
+<main><div class="wrap">
+<div class="pagehead">
+<h1 class="anim reveal" style="--i:0">Content Strategy</h1>
+<p class="lead anim reveal" style="--i:1">Konten media sosial dan video pendek, dari ide dan request sampai brief dan karya jadi.</p>
+</div>
+<!--
+  GANTI: karya-karyamu.
+  Simpan gambar di folder "images", lalu ganti isi <div class="art"> dengan:
+  <img src="images/nama-file.jpg" alt="Deskripsi singkat karya" loading="lazy">
+  Blok warna hanya contoh dan otomatis hilang saat ada gambar.
+-->
+<section id="alur">
+<h2 class="anim reveal" style="--i:0">Alur kerja <span class="jp" aria-hidden="true">進行</span></h2>
+<ol class="flow">
+<li class="anim reveal" style="--i:0"><h3>Ide</h3><p>Mengumpulkan ide dari riset singkat, tren, dan kebutuhan audiens.</p></li>
+<li class="anim reveal" style="--i:1"><h3>Request</h3><p>Menerima kebutuhan dari tim atau klien, termasuk tujuan, platform, dan tenggat.</p></li>
+<li class="anim reveal" style="--i:2"><h3>Brief</h3><p>Menyusun brief tertulis dan menyepakatinya sebelum produksi dimulai.</p></li>
+<li class="anim reveal" style="--i:3"><h3>Karya</h3><p>Memproduksi konten dan memastikan hasilnya sesuai brief.</p></li>
+</ol>
+</section>
+<section id="karya">
+<h2 class="anim reveal" style="--i:0">Karya <span class="jp" aria-hidden="true">作品</span></h2>
+<div class="grid">
+<a class="tile w7 anim reveal" style="--i:0" href="#"><div class="art" style="--ratio:4/3;--c:#c83c1c;--s:#fcf8ec;--t:#03449c;--r:50% 0 50% 0;--r2:0"></div><div class="cap"><h3>Kampanye Hari Bumi</h3><span>Media sosial, 2026</span></div></a>
+<a class="tile w5 anim reveal" style="--i:1" href="#"><div class="art" style="--ratio:5/6;--c:#03449c;--s:#c83c1c;--t:#fcf8ec;--r:50%;--r2:0"></div><div class="cap"><h3>Reels Promo Ramadan</h3><span>Video pendek, 2026</span></div></a>
+<a class="tile w4 anim reveal" style="--i:2" href="#"><div class="art" style="--ratio:4/5;--c:#c83c1c;--s:#1b1a17;--t:#fcf8ec;--r:0;--r2:50%"></div><div class="cap"><h3>Konten Peluncuran Produk</h3><span>Media sosial, 2025</span></div></a>
+<a class="tile w4 anim reveal" style="--i:3" href="#"><div class="art" style="--ratio:4/5;--c:#fcf8ec;--s:#03449c;--t:#c83c1c;--r:50%;--r2:50%"></div><div class="cap"><h3>Seri Tips Desain</h3><span>Edukasi, 2025</span></div></a>
+<a class="tile w4 anim reveal" style="--i:4" href="#"><div class="art" style="--ratio:4/5;--c:#1b1a17;--s:#fcf8ec;--t:#c83c1c;--r:50% 50% 0 0;--r2:0"></div><div class="cap"><h3>Highlight Instagram Kafe</h3><span>Media sosial, 2024</span></div></a>
+</div>
+</section>
+<!-- GANTI: email dan akun sosialmu -->
+</div></main>
+<footer><div class="wrap">© 2026 PORTFOLIO RANDY VASELA</div></footer>
+<script>
+(function(){var b=document.getElementById('theme-toggle');if(!b)return;
+var r=document.documentElement,m=matchMedia('(prefers-color-scheme: dark)');
+function cur(){return r.dataset.theme||(m.matches?'dark':'light')}
+function sync(){var d=cur()==='dark';b.dataset.mode=d?'dark':'light';b.setAttribute('aria-label',d?'Ganti ke mode terang':'Ganti ke mode gelap')}
+b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}sync()});
+if(m.addEventListener)m.addEventListener('change',sync);
+sync();requestAnimationFrame(function(){requestAnimationFrame(function(){b.classList.add('ready')})})})();
+</script>
+<script>
+(function(){var b=document.getElementById('theme-toggle');if(!b)return;
+var r=document.documentElement,m=matchMedia('(prefers-color-scheme: dark)');
+function cur(){return r.dataset.theme||(m.matches?'dark':'light')}
+function sync(){var d=cur()==='dark';b.dataset.mode=d?'dark':'light';b.setAttribute('aria-label',d?'Ganti ke mode terang':'Ganti ke mode gelap')}
+b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}sync()});
+if(m.addEventListener)m.addEventListener('change',sync);
+sync();requestAnimationFrame(function(){requestAnimationFrame(function(){b.classList.add('ready')})})})();
+</script>
+<script>
+(function(){
+var els=[].slice.call(document.querySelectorAll('.reveal'));
+if(!els.length||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var el=e.target;
+ if(e.isIntersecting){el.classList.add('is-in');el.classList.remove('is-out')}
+ else{el.classList.remove('is-in');el.classList.toggle('is-out',e.boundingClientRect.top<(e.rootBounds?e.rootBounds.top:0))}})},{rootMargin:'-8% 0px -8% 0px',threshold:.15});
+els.forEach(function(el){io.observe(el)});
+})();
+</script>
+</body>
+</html>
