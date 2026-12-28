@@ -222,18 +222,18 @@ header{position:relative;z-index:5}
 /* Hero poster: lingkaran, nama, dan foto bertumpuk */
 .hero{--gut:clamp(1.25rem,5vw,3rem);--w:min(calc(100vw - 2*var(--gut)),calc((100svh - 84px)*1.78),1400px);position:relative;width:var(--w);margin-left:calc(50% - var(--w)/2);container-type:inline-size}
 .stage{position:relative;aspect-ratio:1.78/1}
-.stage .disc{position:absolute;z-index:1;left:20.2%;top:-3%;width:55.6%;aspect-ratio:1200/1139}
+.stage .disc{position:absolute;z-index:1;left:15.2%;top:-3%;width:55.6%;aspect-ratio:1200/1139}
 .stage .disc img{display:block;width:100%;height:auto}
 .stage .disc .d-d{display:none}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .stage .disc .d-l{display:none}:root:not([data-theme="light"]) .stage .disc .d-d{display:block}}
 :root[data-theme="dark"] .stage .disc .d-l{display:none}
 :root[data-theme="dark"] .stage .disc .d-d{display:block}
-.hero h1{position:absolute;inset:0;z-index:2;margin:0;font:400 9.6cqw/1 var(--head);color:var(--blue);pointer-events:none}
+.hero h1{position:absolute;inset:0;z-index:2;margin:0;font:400 8.4cqw/1 var(--head);color:var(--blue);pointer-events:none}
 .hero h1 span{position:absolute}
-.hero .n1{left:0;top:25%}
-.hero .n2{right:0;top:47%}
-.stage .photo{position:absolute;z-index:3;left:31.5%;bottom:0;width:29%;height:auto}
-.stage .kanji{position:absolute;z-index:4;left:68%;top:10%;writing-mode:vertical-rl;font:800 3.8cqw/1 var(--jp);letter-spacing:.1em}
+.hero .n1{left:0;top:27%}
+.hero .n2{right:0;top:49%}
+.stage .photo{position:absolute;z-index:3;left:26.5%;bottom:0;width:29%;height:auto}
+.stage .kanji{position:absolute;z-index:4;left:58%;top:10%;writing-mode:vertical-rl;font:800 3.8cqw/1 var(--jp);letter-spacing:.1em}
 .hero .lead{position:absolute;z-index:4;left:0;bottom:6%;width:26%;min-width:12rem;margin:0;padding:0;border:0;font-size:clamp(.82rem,1.3cqw,1rem);line-height:1.55}
 
 /* Gelombang di tepi kiri dan kanan */
