@@ -10,6 +10,21 @@
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;800&family=Zen+Kaku+Gothic+New:wght@700&family=Dela+Gothic+One&display=swap" rel="stylesheet">
 <link rel="icon" href="favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="style.css"><script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin-bottom:2rem}
+.filters button{padding:.25rem 1rem;border:2px solid var(--muted);border-radius:99px;background:none;color:var(--ink);font:500 .875rem/1.6 var(--display);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:var(--on-red)}
+.masonry{columns:4;column-gap:1.2rem}
+.work{break-inside:avoid;margin:0 0 1.2rem;border:1px solid var(--muted);border-radius:6px;overflow:hidden}
+.work[hidden]{display:none}
+.work .ph{position:relative;display:grid;place-items:center;background:var(--c);color:#fff;aspect-ratio:var(--r);text-align:center}
+.work .ph:has(img){aspect-ratio:auto;min-height:8rem}
+.work img{display:block;width:100%;height:auto;position:relative;z-index:1}
+.work figcaption{padding:.6rem .8rem;font-weight:500;line-height:1.4}
+.work small{display:block;color:var(--muted)}
+@media (max-width:900px){.masonry{columns:2}}
+@media (max-width:480px){.masonry{columns:1}}
+</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -22,20 +37,39 @@
 <h1 class="anim reveal" style="--i:0">Graphic Designer</h1>
 <p class="lead anim reveal" style="--i:1">Kumpulan karya desain grafis: identitas merek, logo, poster, dan materi cetak.</p>
 </div>
-<!--
-  GANTI: karya-karyamu.
-  Simpan gambar di folder "images", lalu ganti isi <div class="art"> dengan:
-  <img src="images/nama-file.jpg" alt="Deskripsi singkat karya" loading="lazy">
-  Blok warna hanya contoh dan otomatis hilang saat ada gambar.
--->
 <section id="karya">
-<h2 class="anim reveal" style="--i:0">Karya <span class="jp" aria-hidden="true">作品</span></h2>
-<div class="grid">
-<a class="tile w7 anim reveal" style="--i:0" href="#"><div class="art" style="--ratio:4/3;--c:#1b1a17;--s:#fcf8ec;--t:#c83c1c;--r:50% 50% 0 0;--r2:0"></div><div class="cap"><h3>Kopi Senja</h3><span>Identitas merek, 2026</span></div></a>
-<a class="tile w5 anim reveal" style="--i:1" href="#"><div class="art" style="--ratio:5/6;--c:#d9ccb0;--s:#03449c;--t:#1b1a17;--r:0;--r2:0"></div><div class="cap"><h3>Festival Musik Kota</h3><span>Poster, 2026</span></div></a>
-<a class="tile w4 anim reveal" style="--i:2" href="#"><div class="art" style="--ratio:4/5;--c:#03449c;--s:#fcf8ec;--t:#1b1a17;--r:50%;--r2:50%"></div><div class="cap"><h3>Kemasan Teh Nusantara</h3><span>Kemasan, 2025</span></div></a>
-<a class="tile w4 anim reveal" style="--i:3" href="#"><div class="art" style="--ratio:4/5;--c:#c83c1c;--s:#fcf8ec;--t:#03449c;--r:50% 0 50% 0;--r2:0"></div><div class="cap"><h3>Rebranding Studio Yoga</h3><span>Identitas merek, 2025</span></div></a>
-<a class="tile w4 anim reveal" style="--i:4" href="#"><div class="art" style="--ratio:4/5;--c:#03449c;--s:#c83c1c;--t:#fcf8ec;--r:50%;--r2:0"></div><div class="cap"><h3>Katalog Furnitur</h3><span>Materi cetak, 2024</span></div></a>
+<div class="filters" role="group" aria-label="Kategori karya">
+<button type="button" data-f="" aria-pressed="true">Semua</button>
+<button type="button" data-f="logo-design" aria-pressed="false">Logo Design</button>
+<button type="button" data-f="graphic-design" aria-pressed="false">Graphic Design</button>
+<button type="button" data-f="billboard-design" aria-pressed="false">Billboard Design</button>
+<button type="button" data-f="t-shirt-design" aria-pressed="false">T-shirt Design</button>
+<button type="button" data-f="brochure-design" aria-pressed="false">Brochure Design</button>
+<button type="button" data-f="flyer-design" aria-pressed="false">Flyer Design</button>
+<button type="button" data-f="icon-design" aria-pressed="false">Icon Design</button>
+<button type="button" data-f="short-video" aria-pressed="false">Short Video</button>
+<button type="button" data-f="video" aria-pressed="false">Video</button>
+<button type="button" data-f="3d-modeling" aria-pressed="false">3D Modeling</button>
+<button type="button" data-f="ui-apps" aria-pressed="false">UI Apps</button>
+<button type="button" data-f="ui-ux-website" aria-pressed="false">UI/UX Website</button>
+</div>
+<div class="masonry">
+<figure class="work" data-k="logo-design"><div class="ph" style="--c:#2f4a6b;--r:4/3"><span>Logo DesignCrowd</span><img src="images/design/logo-designcrowd.jpg" alt="Logo DesignCrowd" loading="lazy" onerror="this.remove()"></div><figcaption>Logo DesignCrowd<small>Logo Design</small></figcaption></figure>
+<figure class="work" data-k="graphic-design"><div class="ph" style="--c:#9a4b3c;--r:1/1"><span>Poster Terbaik</span><img src="images/design/poster-terbaik.jpg" alt="Poster Terbaik" loading="lazy" onerror="this.remove()"></div><figcaption>Poster Terbaik<small>Graphic Design</small></figcaption></figure>
+<figure class="work" data-k="brochure-design"><div class="ph" style="--c:#416a45;--r:4/5"><span>Company Profile</span><img src="images/design/company-profile.jpg" alt="Company Profile" loading="lazy" onerror="this.remove()"></div><figcaption>Company Profile<small>Brochure Design</small></figcaption></figure>
+<figure class="work" data-k="flyer-design"><div class="ph" style="--c:#4b3a77;--r:4/3"><span>Flyer Trifold</span><img src="images/design/flyer-trifold.jpg" alt="Flyer Trifold" loading="lazy" onerror="this.remove()"></div><figcaption>Flyer Trifold<small>Flyer Design</small></figcaption></figure>
+<figure class="work" data-k="billboard-design"><div class="ph" style="--c:#8a6a30;--r:1/1"><span>Banner</span><img src="images/design/banner.jpg" alt="Banner" loading="lazy" onerror="this.remove()"></div><figcaption>Banner<small>Billboard Design</small></figcaption></figure>
+<figure class="work" data-k="graphic-design"><div class="ph" style="--c:#33312d;--r:4/5"><span>E-Banner</span><img src="images/design/e-banner.jpg" alt="E-Banner" loading="lazy" onerror="this.remove()"></div><figcaption>E-Banner<small>Graphic Design</small></figcaption></figure>
+<figure class="work" data-k="graphic-design"><div class="ph" style="--c:#2f4a6b;--r:4/3"><span>Poster Digital</span><img src="images/design/poster-digital.jpg" alt="Poster Digital" loading="lazy" onerror="this.remove()"></div><figcaption>Poster Digital<small>Graphic Design</small></figcaption></figure>
+<figure class="work" data-k="graphic-design"><div class="ph" style="--c:#9a4b3c;--r:1/1"><span>Perpusnas</span><img src="images/design/perpusnas.jpg" alt="Perpusnas" loading="lazy" onerror="this.remove()"></div><figcaption>Perpusnas<small>Graphic Design</small></figcaption></figure>
+<figure class="work" data-k="graphic-design"><div class="ph" style="--c:#416a45;--r:4/5"><span>Mandiri</span><img src="images/design/mandiri.jpg" alt="Mandiri" loading="lazy" onerror="this.remove()"></div><figcaption>Mandiri<small>Graphic Design</small></figcaption></figure>
+<figure class="work" data-k="video"><div class="ph" style="--c:#4b3a77;--r:4/3"><span>Video</span><img src="images/design/video.jpg" alt="Video" loading="lazy" onerror="this.remove()"></div><figcaption>Video<small>Video</small></figcaption></figure>
+<figure class="work" data-k="t-shirt-design"><div class="ph" style="--c:#8a6a30;--r:1/1"><span>Desain T-shirt</span><img src="images/design/desain-t-shirt.jpg" alt="Desain T-shirt" loading="lazy" onerror="this.remove()"></div><figcaption>Desain T-shirt<small>T-shirt Design</small></figcaption></figure>
+<figure class="work" data-k="icon-design"><div class="ph" style="--c:#33312d;--r:4/5"><span>Set Ikon</span><img src="images/design/set-ikon.jpg" alt="Set Ikon" loading="lazy" onerror="this.remove()"></div><figcaption>Set Ikon<small>Icon Design</small></figcaption></figure>
+<figure class="work" data-k="short-video"><div class="ph" style="--c:#2f4a6b;--r:4/3"><span>Short Video</span><img src="images/design/short-video.jpg" alt="Short Video" loading="lazy" onerror="this.remove()"></div><figcaption>Short Video<small>Short Video</small></figcaption></figure>
+<figure class="work" data-k="3d-modeling"><div class="ph" style="--c:#9a4b3c;--r:1/1"><span>Model 3D</span><img src="images/design/model-3d.jpg" alt="Model 3D" loading="lazy" onerror="this.remove()"></div><figcaption>Model 3D<small>3D Modeling</small></figcaption></figure>
+<figure class="work" data-k="ui-apps"><div class="ph" style="--c:#416a45;--r:4/5"><span>UI Aplikasi</span><img src="images/design/ui-aplikasi.jpg" alt="UI Aplikasi" loading="lazy" onerror="this.remove()"></div><figcaption>UI Aplikasi<small>UI Apps</small></figcaption></figure>
+<figure class="work" data-k="ui-ux-website"><div class="ph" style="--c:#4b3a77;--r:4/3"><span>Desain Website</span><img src="images/design/desain-website.jpg" alt="Desain Website" loading="lazy" onerror="this.remove()"></div><figcaption>Desain Website<small>UI/UX Website</small></figcaption></figure>
 </div>
 </section>
 <!-- GANTI: email dan akun sosialmu -->
@@ -59,6 +93,11 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var el=e.tar
  else{el.classList.remove('is-in');el.classList.toggle('is-out',e.boundingClientRect.top<(e.rootBounds?e.rootBounds.top:0))}})},{rootMargin:'-8% 0px -8% 0px',threshold:.15});
 els.forEach(function(el){io.observe(el)});
 })();
+</script>
+<script>
+document.querySelector('.filters').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+this.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+document.querySelectorAll('.work').forEach(function(w){w.hidden=!!b.dataset.f&&w.dataset.k!==b.dataset.f})});
 </script>
 </body>
 </html>
