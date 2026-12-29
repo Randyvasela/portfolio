@@ -1,0 +1,30 @@
+/* Halaman detail proyek. Dipakai bersama style.css. */
+.crumb{margin:0 0 1rem;color:var(--muted);font-size:.95rem}
+.crumb a{color:var(--ink);font-weight:500;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:4px}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.5rem 0 0;padding:0;list-style:none}
+.chips li{padding:.2em .85em;border:1px solid var(--ink);border-radius:999px;font-size:.85rem}
+.cover{display:grid;place-items:center;aspect-ratio:16/8;margin:2.5rem 0 0;padding:1rem;overflow:hidden;background:var(--c);color:#fcf8ec;font:400 clamp(1.5rem,4.5vw,3.25rem)/1.1 var(--head);text-align:center;text-transform:uppercase}
+.cover img{width:100%;height:100%;object-fit:cover}
+.pgrid{display:grid;grid-template-columns:1.5fr 1fr;gap:3rem}
+.pgrid p,#tantangan p,#hasil p{margin:0 0 1rem;max-width:62ch}
+.todo{color:var(--muted)}
+.pmeta{margin:0}
+.pmeta dt{font-weight:800}
+.pmeta dd{margin:0 0 1.1rem;color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem;margin:0;padding:0;list-style:none;counter-reset:s}
+.steps li{counter-increment:s;padding-top:1rem;border-top:2px solid var(--ink)}
+.steps li::before{content:counter(s,decimal-leading-zero);display:block;margin-bottom:.6rem;font:400 1.75rem/1 var(--head);color:var(--red)}
+.steps h3{margin:0 0 .4rem;font:800 1.0625rem/1.3 var(--display)}
+.steps p{margin:0}
+.gal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1.5rem}
+.gal .ph{display:grid;place-items:center;aspect-ratio:4/3;overflow:hidden;background:var(--c);color:#fcf8ec;font-size:.9rem}
+.gal .ph img{width:100%;height:100%;object-fit:cover}
+.pnav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1.5rem;padding-top:clamp(2.5rem,7vw,4rem);border-top:2px solid var(--ink)}
+.pn{display:block;max-width:22rem;text-decoration:none}
+.pn.r{text-align:right;margin-left:auto}
+.pn small{display:block;color:var(--muted);font-size:.9rem}
+.pn strong{display:block;margin-top:.25rem;font:400 clamp(1.2rem,2.6vw,1.75rem)/1.15 var(--head);text-transform:uppercase}
+.pn:hover strong{color:var(--red)}
+.allp{margin:2rem 0 0;padding-bottom:clamp(2.5rem,7vw,4rem)}
+.allp a{font-weight:500;text-decoration:underline;text-decoration-color:var(--red);text-decoration-thickness:2px;text-underline-offset:5px}
+@media (max-width:900px){.pgrid{grid-template-columns:1fr;gap:1.5rem}.steps,.gal{grid-template-columns:1fr}.cover{aspect-ratio:4/3}.pn.r{text-align:left;margin-left:0}}
