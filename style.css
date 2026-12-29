@@ -291,3 +291,13 @@ header{position:relative;z-index:5}
 .pcard ul li{padding:.15rem .75rem;border:1px solid var(--ink);border-radius:99px;font-size:.75rem}
 @media (max-width:900px){.projects{grid-template-columns:repeat(2,minmax(0,1fr))}.stair{grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:none;gap:1.5rem 0}.stair>li{display:block}.stair>li h3{margin-top:0!important}}
 @media (max-width:560px){.projects,.stair{grid-template-columns:1fr}}
+
+@media (min-width:901px){
+.stair.s5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.stair.s7{grid-template-columns:repeat(7,minmax(0,1fr))}
+.stair.s5>li:nth-child(5) h3{margin-top:13.6rem}
+.stair.s7>li h3{padding-inline:.6rem;font-size:.9rem}
+.stair.s7>li:nth-child(n) h3{margin-top:0}
+.stair.s7>li:nth-child(even) h3{margin-top:3.4rem}
+.stair.s7 ul{padding:1.5rem .4rem 0 1.4rem;font-size:.85rem}
+}
