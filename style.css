@@ -169,13 +169,13 @@ main{overflow-x:clip}
 
 /* Klien: deretan kartu miring bergaya cetak Jepang */
 .cflow{--pad:calc(max(0px,(100vw - 1180px)/2) + clamp(1.25rem,5vw,3rem));width:100vw;margin-left:calc(50% - 50vw)}
-.cards{display:flex;gap:1.75rem;margin:0;padding:2.75rem var(--pad) 2.25rem;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);scrollbar-width:none;cursor:grab}
+.cards{--cw:200px;display:flex;gap:1.1rem;margin:0;padding:1.75rem var(--pad) 1.5rem;list-style:none;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--pad);scrollbar-width:none;cursor:grab}
 .cards::-webkit-scrollbar{display:none}
 .cards.drag{cursor:grabbing;scroll-snap-type:none}
 .cards:focus-visible{outline-offset:-4px}
-.card{flex:none;width:min(72vw,300px);scroll-snap-align:start;user-select:none;will-change:transform}
+.card{flex:none;width:min(58vw,var(--cw));scroll-snap-align:start;user-select:none;will-change:transform}
 .panel{position:relative;aspect-ratio:4/3}
-.panel .logo{position:absolute;inset:0;margin:auto;max-width:78%;max-height:66%;width:auto;height:auto;object-fit:contain;pointer-events:none;filter:grayscale(1)}
+.panel .logo{position:absolute;inset:0;margin:auto;max-width:74%;max-height:58%;width:auto;height:auto;object-fit:contain;pointer-events:none;filter:grayscale(1)}
 .cctl{display:flex;justify-content:center}
 .cbar{position:relative;flex:none;width:min(420px,60vw);height:2px;margin:12px 0;background:rgba(120,120,120,.4);cursor:pointer}
 .cbar::before{content:"";position:absolute;inset:-12px 0}
