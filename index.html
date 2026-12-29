@@ -210,5 +210,12 @@ addEventListener('scroll',on,{passive:true});addEventListener('resize',on);upd()
 </script>
 <a class="wa" href="https://wa.me/6289655494770?text=Halo%20Randy%2C%20saya%20tertarik%20untuk%20hire%20kamu." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M3 21l1.7-5A9 9 0 1 1 8 19.3z"/><path fill="currentColor" stroke="none" d="M8.6 7.6c.4-.3 1-.3 1.2.2l.9 2c.1.3-.5 1-.7 1.2.8 1.6 2 2.7 3.6 3.500.3-.2.800-1 1.1-.9l2 1c.3.6-.5 1.900-1.700 2-3 .400-8-4-7.600-7.200.1-.8.600-1.500 1.200-1.800z"/></svg>Hire saya</a>
 <style>.wa{position:fixed;right:1.25rem;bottom:calc(1.25rem + env(safe-area-inset-bottom,0px));z-index:50;display:flex;align-items:center;gap:.6rem;padding:.75rem 1.25rem;border-radius:99px;background:#128c4a;color:#fff;font-weight:800;text-decoration:none;box-shadow:0 4px 14px #0004}.wa:hover{background:#0f7a40}footer{padding-bottom:5rem}</style>
+<script>
+document.querySelectorAll('.toolgrid li').forEach(function(li){
+var f={'TikTok Ads Manager':'tiktok','Google Ads':'googleads','Blender':'blender'}[li.querySelector('strong').textContent],s=li.querySelector('svg');if(!f)return;
+var u='images/icons/'+f+'.svg',im=new Image();
+im.onload=function(){var m=document.createElement('span');m.setAttribute('aria-hidden','true');m.style.cssText='flex:none;width:'+s.clientWidth+'px;height:'+s.clientHeight+'px;background:'+getComputedStyle(s).color.toString()+';-webkit-mask:url('+u+') center/contain no-repeat;mask:url('+u+') center/contain no-repeat';s.replaceWith(m)};
+im.src=u});
+</script>
 </body>
 </html>
