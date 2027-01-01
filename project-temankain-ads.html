@@ -13,6 +13,15 @@
 <link rel="stylesheet" href="project.css">
 <script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23c83c1c'/%3E%3C/svg%3E">
+<style>
+.vgrid,.adgrid{display:grid;gap:1.4rem;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
+.vcard h3{margin:.25rem 0}.vcard small,.vnote{color:var(--muted)}
+.vthumb{position:relative;display:block;width:100%;aspect-ratio:16/9;padding:0;border:0;border-radius:14px;overflow:hidden;background:#000;cursor:pointer}
+.vthumb img,.vgrid iframe{display:block;width:100%;height:100%;object-fit:cover;border:0}
+.vgrid iframe{height:auto;aspect-ratio:16/9;border-radius:14px}
+.play{position:absolute;inset:0;margin:auto;width:3.5rem;height:3.5rem;display:grid;place-items:center;border-radius:50%;background:#c83c1c;color:#fff}
+.adfig{margin:0}.adfig img{width:100%;height:auto;border-radius:10px}
+</style>
 </head>
 <body>
 <header><div class="wrap">
@@ -27,34 +36,30 @@
 <p class="lead anim reveal" style="--i:2">Konsep dan materi iklan untuk Temankain.</p>
 <ul class="chips anim reveal" style="--i:3"><li>Konsep iklan</li><li>Art direction</li><li>Materi digital</li></ul>
 </div>
-<!--
-  GANTI: gambar sampul. Simpan di images/projects, lalu ganti isi <div class="cover"> dengan:
-  <img src="images/projects/temankain-ads-cover.jpg" alt="Sampul proyek Temankain Ads">
--->
-<div class="cover anim reveal" style="--i:0;--c:#9b4d3d"><span>Temankain Ads</span></div>
 <section id="ringkasan">
 <h2 class="anim reveal" style="--i:0">Ringkasan <span class="jp" aria-hidden="true">概要</span></h2>
-<div class="pgrid">
-<div><p class="todo anim reveal" style="--i:1">Tulis latar belakang proyek: siapa kliennya, apa tujuannya, dan apa yang kamu kerjakan.</p></div>
-<dl class="pmeta anim reveal" style="--i:2"><dt>Peran</dt><dd>Creative Strategy</dd><dt>Layanan</dt><dd>Konsep iklan, Art direction, Materi digital</dd></dl>
+<div class="pgrid"><div><p>Pengembangan brand dan konten digital Temankain, solusi kain premium, periode 2021–2022. Tujuannya menonjolkan nilai jual konsep desain fashion dan layanan lewat video branding, storytelling, dan iklan digital.</p></div>
+<dl class="pmeta"><dt>Peran</dt><dd>Creative Strategy</dd><dt>Audiens</dt><dd>23–44 tahun: penjahit, entrepreneur, pemilik bisnis fashion</dd><dt>Kanal</dt><dd>Facebook, Instagram, TikTok, YouTube</dd></dl></div>
+</section>
+<section id="video">
+<h2 class="anim reveal" style="--i:0">Video <span class="jp" aria-hidden="true">動画</span></h2>
+<div class="vgrid">
+<article class="vcard"><button type="button" class="vthumb" data-video=""><img src="images/projects/temankain-video-branding.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></button><small>Branding video</small><h3>Solusi Kain Kualitas Premium</h3><p>Memperkenalkan identitas dan proposisi nilai Temankain.</p><p class="vnote" role="status"></p></article>
+<article class="vcard"><button type="button" class="vthumb" data-video=""><img src="images/projects/temankain-video-trust.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></button><small>Storytelling</small><h3>Trust, Safe &amp; Healthy</h3><p>POV karyawan di masa pandemi untuk membangun kedekatan dan kepercayaan.</p><p class="vnote" role="status"></p></article>
+<article class="vcard"><button type="button" class="vthumb" data-video=""><img src="images/projects/temankain-video-ads.jpg" alt="" loading="lazy"><span class="play" aria-hidden="true">▶</span></button><small>Ads video</small><h3>Bu Haji tentang Kain</h3><p>Testimoni pelanggan dengan karakter lokal Sunda untuk wanita pebisnis Jawa Barat.</p><p class="vnote" role="status"></p></article>
 </div>
 </section>
-<section id="tantangan">
-<h2 class="anim reveal" style="--i:0">Tantangan <span class="jp" aria-hidden="true">課題</span></h2>
-<p class="todo anim reveal" style="--i:1">Ceritakan masalah atau kebutuhan utama yang harus dijawab proyek ini.</p>
-</section>
-<section id="pendekatan">
-<h2 class="anim reveal" style="--i:0">Pendekatan <span class="jp" aria-hidden="true">手法</span></h2>
-<ol class="steps"><li class="anim reveal" style="--i:0"><h3>Strategi</h3><p class="todo">Jelaskan langkah ini dalam satu atau dua kalimat.</p></li><li class="anim reveal" style="--i:1"><h3>Konsep</h3><p class="todo">Jelaskan langkah ini dalam satu atau dua kalimat.</p></li><li class="anim reveal" style="--i:2"><h3>Eksekusi</h3><p class="todo">Jelaskan langkah ini dalam satu atau dua kalimat.</p></li></ol>
-</section>
 <section id="hasil">
-<h2 class="anim reveal" style="--i:0">Hasil <span class="jp" aria-hidden="true">成果</span></h2>
-<p class="todo anim reveal" style="--i:1">Tuliskan hasil akhir dan dampaknya, bila ada angka atau tanggapan klien.</p>
+<h2 class="anim reveal" style="--i:0">Performa iklan <span class="jp" aria-hidden="true">成果</span></h2>
+<p><strong>Seluruh angka iklan di bagian ini adalah data simulasi untuk portfolio, bukan hasil kampanye aktual.</strong></p>
+<div class="adgrid">
+<figure class="adfig"><img src="images/projects/temankain-meta-ads.jpg" alt="Mockup simulasi Meta Ads" loading="lazy"><figcaption><strong>Meta Ads (simulasi)</strong> Spend Rp8,3 jt · Reach 186.403 · CTR 1,50% · CPC Rp1.349 · 126 percakapan</figcaption></figure>
+<figure class="adfig"><img src="images/projects/temankain-google-ads.jpg" alt="Mockup simulasi Google Ads" loading="lazy"><figcaption><strong>Google Ads (simulasi)</strong> Spend Rp4,2 jt · 96.000 impresi · CTR 3,20% · CPC Rp1.367 · 82 konversi</figcaption></figure>
+</div>
 </section>
-<!-- GANTI: gambar proyek. Ganti isi tiap <div class="ph"> dengan <img src="images/projects/temankain-ads-1.jpg" alt="..."> -->
-<section id="galeri">
-<h2 class="anim reveal" style="--i:0">Galeri <span class="jp" aria-hidden="true">画像</span></h2>
-<div class="gal"><div class="ph anim reveal" style="--i:0;--c:#9b4d3d"><span>Gambar 1</span></div><div class="ph anim reveal" style="--i:1;--c:#9b4d3d"><span>Gambar 2</span></div><div class="ph anim reveal" style="--i:2;--c:#9b4d3d"><span>Gambar 3</span></div></div>
+<section id="evaluasi">
+<h2 class="anim reveal" style="--i:0">Langkah berikutnya <span class="jp" aria-hidden="true">評価</span></h2>
+<ul><li>Kembangkan materi "Bu Haji" lewat variasi hook, potongan testimoni, dan Reels.</li><li>Perkuat keyword intensi tinggi seputar kain premium dan kebutuhan penjahit.</li><li>Rapikan pelacakan konversi dengan UTM dan deduplikasi lead.</li></ul>
 </section>
 <nav class="pnav" aria-label="Proyek lainnya">
 <a class="pn anim reveal" style="--i:0" href="project-m-rooster-denim.html"><small>Sebelumnya</small><strong>M-Rooster Denim</strong></a>
@@ -81,6 +86,13 @@ var io=new IntersectionObserver(function(es){es.forEach(function(e){var el=e.tar
  else{el.classList.remove('is-in');el.classList.toggle('is-out',e.boundingClientRect.top<(e.rootBounds?e.rootBounds.top:0))}})},{rootMargin:'-8% 0px -8% 0px',threshold:.15});
 els.forEach(function(el){io.observe(el)});
 })();
+</script>
+<script>
+document.querySelectorAll('.vthumb').forEach(function(b){b.addEventListener('click',function(){
+var u=b.dataset.video;if(!u){b.parentNode.querySelector('.vnote').textContent='Video segera hadir.';return}
+var m=u.match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);
+if(!m){window.open(u,'_blank','noopener');return}
+var f=document.createElement('iframe');f.src='https://www.youtube-nocookie.com/embed/'+m[1]+'?autoplay=1';f.allow='autoplay; fullscreen';f.title=b.parentNode.querySelector('h3').textContent;b.replaceWith(f)})});
 </script>
 </body>
 </html>
