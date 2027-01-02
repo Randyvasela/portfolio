@@ -1,71 +1,171 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gallery, Graphic Designer</title>
+<title>Portfolio Graphic Design – PORTFOLIO 2027</title>
+<meta name="description" content="Kumpulan karya desain grafis saya: logo, materi promosi dan cetak, merchandise, ikon, video, 3D, hingga desain UI/UX.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;800&family=Zen+Kaku+Gothic+New:wght@700&family=Dela+Gothic+One&display=swap" rel="stylesheet">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="stylesheet" href="style.css"><script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 <style>
-:root{--bg:#fff;--fg:#1c1d24;--line:#c9cad3;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--bg:#17181f;--fg:#eeeef2;--line:#444655;color-scheme:dark}}
-body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,sans-serif}
-.gal{max-width:1100px;margin:auto;padding:40px 16px}
-.gal button{font:inherit;color:inherit;background:none;border:1px solid var(--line);border-radius:6px;cursor:pointer}
-.gal .filter{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
-.gal .filter button{padding:8px 14px}
-.gal .filter [aria-pressed=true]{background:var(--fg);color:var(--bg)}
-.gal .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px}
-.gal .item{padding:0;border:0;text-align:left}
-.gal .item[hidden]{display:none}
-.gal .item img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:6px}
-.gal .item b{display:block;margin-top:8px}
-.gal .item small{opacity:.7}
-.gal dialog{border:0;padding:12px;background:var(--bg);color:var(--fg);width:min(94vw,1200px);border-radius:8px}
-.gal dialog::backdrop{background:#000c}
-.gal dialog img,.gal dialog video{display:block;width:100%;max-height:78vh;object-fit:contain;margin-top:8px}
-.gal .close{padding:6px 12px}
+.filters{display:flex;flex-wrap:wrap;justify-content:center;gap:.6rem;margin-bottom:2rem}
+.filters button{padding:.25rem 1rem;border:2px solid var(--muted);border-radius:99px;background:none;color:var(--ink);font:500 .875rem/1.6 var(--display);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--red);border-color:var(--red);color:var(--on-red)}
+.masonry{columns:4;column-gap:1.2rem}
+.work{break-inside:avoid;margin:0 0 1.2rem;border:1px solid var(--muted);border-radius:6px;overflow:hidden}
+.work[hidden]{display:none}
+.work .ph{position:relative;display:grid;place-items:center;background:var(--c);color:#fff;aspect-ratio:var(--r);text-align:center}
+.work .ph:has(img){aspect-ratio:auto;min-height:8rem}
+.work img{display:block;width:100%;height:auto;position:relative;z-index:1}
+.work figcaption{padding:.6rem .8rem;font-weight:500;line-height:1.4}
+.work small{display:block;color:var(--muted)}
+@media (max-width:900px){.masonry{columns:2}}
+@media (max-width:480px){.masonry{columns:1}}
 </style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23c83c1c'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>.work .ph span:has(+img),.pv-media .ph span:has(+img){display:none}</style>
 </head>
 <body>
-<main class="gal">
-  <h1>Gallery</h1>
-  <div class="filter">
-    <button data-f="all" aria-pressed="true">Semua</button>
-    <button data-f="3d" aria-pressed="false">3D Visualization</button>
-    <button data-f="video" aria-pressed="false">Video</button>
-  </div>
-  <div class="grid"></div>
-  <dialog><button class="close">Tutup</button><div class="view"></div></dialog>
-</main>
+<header><div class="wrap">
+<strong><a href="index.html">PORTFOLIO 2027</a></strong>
+<nav aria-label="Navigasi utama"><a href="index.html">Intro</a><a href="gallery.html" aria-current="page">Graphic Design</a><a href="creative-strategy.html">Creative Strategy</a><a href="content-lead.html">Content Strategy</a><a href="index.html#kontak">Kontak</a></nav>
+<button type="button" id="theme-toggle" class="theme-btn" aria-label="Ganti ke mode gelap"><svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor"/></svg><svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9L7 7M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/></svg><span class="knob" aria-hidden="true"></span></button>
+</div></header>
+<main><div class="wrap">
+<div class="pagehead">
+<h1 class="anim reveal" style="--i:0">Portfolio Graphic Design</h1>
+<p class="lead anim reveal" style="--i:1">Kumpulan karya desain grafis saya: logo, materi promosi dan cetak, merchandise, ikon, video, 3D, hingga desain UI/UX.</p>
+</div>
+<section id="karya">
+<div class="filters" role="group" aria-label="Kategori karya">
+<button type="button" data-f="" aria-pressed="true">Semua</button>
+<button type="button" data-f="logo-design" aria-pressed="false">Logo Design</button>
+<button type="button" data-f="logo-branding" aria-pressed="false">Logo Branding</button>
+<button type="button" data-f="billboard-design" aria-pressed="false">Billboard Design</button>
+<button type="button" data-f="t-shirt-design" aria-pressed="false">T-shirt Design</button>
+<button type="button" data-f="brochure-design" aria-pressed="false">Brochure Design</button>
+<button type="button" data-f="flyer-design" aria-pressed="false">Flyer Design</button>
+<button type="button" data-f="icon-design" aria-pressed="false">Icon Design</button>
+<button type="button" data-f="short-video" aria-pressed="false">Short Video</button>
+<button type="button" data-f="video" aria-pressed="false">Video</button>
+<button type="button" data-f="3d-modeling" aria-pressed="false">3D Modeling</button>
+<button type="button" data-f="ui-ux-website" aria-pressed="false">UI/UX Website</button>
+<button type="button" data-f="digital-illustration" aria-pressed="false">Digital Illustration</button>
+<button type="button" data-f="brochure-poster-design" aria-pressed="false">Brochure &amp; Poster Design</button>
+<button type="button" data-f="landscape-illustration" aria-pressed="false">Landscape Illustration</button>
+<button type="button" data-f="advertising-campaign" aria-pressed="false">Advertising Campaign</button>
+<button type="button" data-f="editorial-design" aria-pressed="false">Editorial Design</button>
+<button type="button" data-f="product-label-design" aria-pressed="false">Product Label Design</button>
+<button type="button" data-f="hotel-campaign-design" aria-pressed="false">Hotel Campaign Design</button>
+<button type="button" data-f="caricature-illustration" aria-pressed="false">Caricature Illustration</button>
+<button type="button" data-f="infographic-design" aria-pressed="false">Infographic Design</button>
+<button type="button" data-f="ui-design" aria-pressed="false">UI Design (Apps &amp; Software)</button>
+<button type="button" data-f="digital-imaging" aria-pressed="false">Digital Imaging</button>
+</div>
+<div class="masonry">
+<figure class="work" data-k="logo-design" data-d="Identitas visual premium yang memadukan simbol heraldik dan estetika arsitektur modern untuk merepresentasikan kepercayaan, prestise, dan profesionalisme."><div class="ph" style="--c:#33312d;--r:4/3"><span>Meridian</span><img src="images/design/meridian.jpg" alt="Meridian" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>Meridian<small>Logo Design</small></figcaption></figure>
+<figure class="work" data-k="logo-design" data-d="Identitas merek yang merepresentasikan pencarian talenta unggul melalui simbol pencapaian dan keunggulan, dengan karakter visual yang berani dan berwibawa."><div class="ph" style="--c:#33312d;--r:4/3"><span>Legacy Talent Search</span><img src="images/design/legacy-talent-search.jpg" alt="Legacy Talent Search" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>Legacy Talent Search<small>Logo Design</small></figcaption></figure>
+<figure class="work" data-k="logo-design" data-d="Identitas minimalis dengan pendekatan arsitektural yang menggabungkan kesederhanaan bentuk dan karakter elegan untuk membangun citra merek yang modern dan terpercaya."><div class="ph" style="--c:#33312d;--r:4/3"><span>Finca Build</span><img src="images/design/finca-build.jpg" alt="Finca Build" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>Finca Build<small>Logo Design</small></figcaption></figure>
+<figure class="work" data-k="logo-design" data-d="Identitas institusional yang menggabungkan karakter akademis dengan simbol visual yang kuat, menciptakan kesan berwibawa, progresif, dan mudah dikenali."><div class="ph" style="--c:#33312d;--r:4/3"><span>DCU</span><img src="images/design/dcu.jpg" alt="DCU" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>DCU<small>Logo Design</small></figcaption></figure>
+<figure class="work" data-k="logo-design" data-d="Identitas visual ekspresif dengan inspirasi bentuk kipas dan komposisi dinamis, menghadirkan karakter unik yang memadukan kreativitas, energi, dan keanggunan."><div class="ph" style="--c:#33312d;--r:4/3"><span>Akkordeon</span><img src="images/design/akkordeon.jpg" alt="Akkordeon" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>Akkordeon<small>Logo Design</small></figcaption></figure>
+<figure class="work" data-k="logo-branding" data-d="Identitas merek bernuansa rustic heritage yang memadukan simbol alam, tipografi klasik, dan palet warna hangat untuk membangun karakter autentik, bersahaja, dan berakar pada tradisi."><div class="ph" style="--c:#33312d;--r:4/3"><span>New Horizon Ranch</span><img src="images/design/new-horizon-ranch.jpg" alt="New Horizon Ranch" width="1600" height="961" loading="lazy" onerror="this.remove()"></div><figcaption>New Horizon Ranch<small>Logo Branding</small></figcaption></figure>
+<figure class="work" data-k="logo-branding" data-d="Pengembangan identitas visual premium dengan pendekatan minimalis dan elegan. Perpaduan monogram geometris, tipografi modern, dan warna monokrom menciptakan citra eksklusif serta berkelas."><div class="ph" style="--c:#33312d;--r:4/3"><span>Vantage</span><img src="images/design/vantage.jpg" alt="Vantage" width="1600" height="961" loading="lazy" onerror="this.remove()"></div><figcaption>Vantage<small>Logo Branding</small></figcaption></figure>
+<figure class="work" data-k="logo-branding" data-d="Identitas futuristik yang terinspirasi dari energi, gerakan, dan elemen organik. Perpaduan warna biru dan hijau menghadirkan karakter inovatif, dinamis, dan berorientasi pada masa depan."><div class="ph" style="--c:#33312d;--r:4/3"><span>Fluxa</span><img src="images/design/fluxa.jpg" alt="Fluxa" width="1600" height="973" loading="lazy" onerror="this.remove()"></div><figcaption>Fluxa<small>Logo Branding</small></figcaption></figure>
+<figure class="work" data-k="advertising-campaign" data-d="Kampanye visual minuman dengan pendekatan playful dan penuh energi. Perpaduan warna tropis, komposisi produk, dan elemen buah menciptakan kesan segar yang kuat serta membangun daya tarik bagi konsumen muda."><div class="ph" style="--c:#33312d;--r:4/3"><span>Fruitamin Coco Bit</span><img src="images/design/fruitamin-coco-bit.jpg" alt="Fruitamin Coco Bit" width="1600" height="900" loading="lazy" onerror="this.remove()"></div><figcaption>Fruitamin Coco Bit<small>Advertising Campaign</small></figcaption></figure>
+<figure class="work" data-k="flyer-design" data-d="Materi promosi perangkat lunak POS yang menggabungkan hierarki informasi, visual produk, dan penawaran harga secara terstruktur untuk mengomunikasikan solusi bisnis dengan jelas dan profesional."><div class="ph" style="--c:#33312d;--r:4/3"><span>Primezzy ezzyPOS</span><img src="images/design/primezzy-ezzypos.jpg" alt="Primezzy ezzyPOS" width="1061" height="1500" loading="lazy" onerror="this.remove()"></div><figcaption>Primezzy ezzyPOS<small>Flyer Design</small></figcaption></figure>
+<figure class="work" data-k="digital-illustration" data-d="Ilustrasi karakter bernuansa whimsical yang menangkap kehangatan suasana hujan melalui permainan tekstur, warna, dan ekspresi karakter yang menggemaskan."><div class="ph" style="--c:#33312d;--r:4/3"><span>Totoro Rainy Day</span><img src="images/design/totoro-rainy-day.jpg?v=2" alt="Totoro Rainy Day" width="1080" height="1350" loading="lazy" onerror="this.remove()"></div><figcaption>Totoro Rainy Day<small>Digital Illustration</small></figcaption></figure>
+<figure class="work" data-k="logo-design" data-d="Identitas visual dengan pendekatan monogram geometris yang memadukan karakter elegan dan ketegasan bentuk. Dirancang untuk menghadirkan kesan eksklusif melalui aplikasi emboss pada material kulit."><div class="ph" style="--c:#33312d;--r:4/3"><span>Almafia</span><img src="images/design/almafia.jpg" alt="Almafia" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>Almafia<small>Logo Design</small></figcaption></figure>
+<figure class="work" data-k="brochure-poster-design" data-d="Materi pemasaran properti syariah yang mengangkat suasana hunian nyaman melalui fotografi arsitektur, palet warna natural, dan tata letak informatif untuk memperkuat daya tarik pemasaran."><div class="ph" style="--c:#33312d;--r:4/3"><span>Alsa Griya</span><img src="images/design/alsa-griya.jpg" alt="Alsa Griya" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>Alsa Griya<small>Brochure &amp; Poster Design</small></figcaption></figure>
+<figure class="work" data-k="landscape-illustration" data-d="Ilustrasi arsitektur dengan pendekatan flat color dan perspektif dinamis. Permainan bentuk geometris serta palet warna cerah menghadirkan interpretasi visual bangunan yang artistik dan kontemporer."><div class="ph" style="--c:#33312d;--r:4/3"><span>Mediterranean Architecture</span><img src="images/design/mediterranean-architecture.jpg" alt="Mediterranean Architecture" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>Mediterranean Architecture<small>Landscape Illustration</small></figcaption></figure>
+<figure class="work" data-k="digital-illustration" data-d="Ilustrasi karakter rubah dengan pendekatan visual organik dan warna-warna hangat. Komposisi dedaunan dan elemen alam membangun suasana yang tenang, imajinatif, dan penuh karakter."><div class="ph" style="--c:#33312d;--r:4/3"><span>The Little Fox</span><img src="images/design/the-little-fox.jpg" alt="The Little Fox" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>The Little Fox<small>Digital Illustration</small></figcaption></figure>
+<figure class="work" data-k="advertising-campaign" data-d="Rangkaian materi promosi digital untuk aplikasi belanja dan layanan pembayaran. Menggabungkan visual produk, ilustrasi 3D, dan pesan komunikatif untuk memperkenalkan fitur serta kemudahan layanan kepada pengguna."><div class="ph" style="--c:#33312d;--r:4/3"><span>My Cemerlang</span><img src="images/design/my-cemerlang.jpg" alt="My Cemerlang" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>My Cemerlang<small>Advertising Campaign</small></figcaption></figure>
+<figure class="work" data-k="advertising-campaign" data-d="Kampanye digital pembiayaan kendaraan dengan beragam pendekatan visual untuk menjangkau kebutuhan dan gaya hidup konsumen. Menggabungkan fotografi kendaraan, storytelling keluarga, serta pesan promosi yang persuasif."><div class="ph" style="--c:#33312d;--r:4/3"><span>KEMO x Mandiri Finance</span><img src="images/design/kemo-x-mandiri-finance.jpg" alt="KEMO x Mandiri Finance" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>KEMO x Mandiri Finance<small>Advertising Campaign</small></figcaption></figure>
+<figure class="work" data-k="editorial-design" data-d="Desain buku saku kelembagaan dengan eksplorasi pola geometris terinspirasi ornamen tradisional. Perpaduan warna kontras dan sistem layout yang konsisten menciptakan identitas editorial yang modern dan komunikatif."><div class="ph" style="--c:#33312d;--r:4/3"><span>Buku Saku Komite Sekolah</span><img src="images/design/buku-saku-komite-sekolah.jpg" alt="Buku Saku Komite Sekolah" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>Buku Saku Komite Sekolah<small>Editorial Design</small></figcaption></figure>
+<figure class="work" data-k="advertising-campaign" data-d="Kampanye media sosial untuk layanan belanja kebutuhan dapur. Menghadirkan pendekatan visual lifestyle dengan fotografi, warna segar, dan storytelling untuk membangun kedekatan dengan konsumen."><div class="ph" style="--c:#33312d;--r:4/3"><span>Sembaqo Sayur</span><img src="images/design/sembaqo-sayur.jpg" alt="Sembaqo Sayur" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>Sembaqo Sayur<small>Advertising Campaign</small></figcaption></figure>
+<figure class="work" data-k="product-label-design" data-d="Desain label produk bakery hotel dengan eksplorasi tipografi script yang elegan. Menciptakan karakter visual yang menggugah selera sekaligus menjaga konsistensi identitas produk."><div class="ph" style="--c:#33312d;--r:4/3"><span>Grand Cordela Bakery Collection</span><img src="images/design/grand-cordela-bakery-collection.jpg" alt="Grand Cordela Bakery Collection" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>Grand Cordela Bakery Collection<small>Product Label Design</small></figcaption></figure>
+<figure class="work" data-k="hotel-campaign-design" data-d="Kampanye promosi tematik Chinese New Year dan Valentine&#x27;s Day untuk hospitality. Menggabungkan elemen budaya oriental, ornamen dekoratif, dan tipografi ekspresif dalam komposisi perayaan yang meriah."><div class="ph" style="--c:#33312d;--r:4/3"><span>Gong Xi Fa Chai with Love</span><img src="images/design/gong-xi-fa-chai-with-love.jpg" alt="Gong Xi Fa Chai with Love" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>Gong Xi Fa Chai with Love<small>Hotel Campaign Design</small></figcaption></figure>
+<figure class="work" data-k="caricature-illustration" data-d="Ilustrasi karikatur kolektif untuk kebutuhan promosi event hotel. Mengolah karakter personal menjadi komposisi visual yang ekspresif, humoris, dan memiliki daya tarik sebagai media komunikasi acara."><div class="ph" style="--c:#33312d;--r:4/3"><span>Horizon Bandung – Guest Star Event</span><img src="images/design/horizon-bandung-guest-star-event.jpg" alt="Horizon Bandung – Guest Star Event" width="1061" height="1500" loading="lazy" onerror="this.remove()"></div><figcaption>Horizon Bandung – Guest Star Event<small>Caricature Illustration</small></figcaption></figure>
+<figure class="work" data-k="caricature-illustration" data-d="Ilustrasi karikatur tim dengan pendekatan personal dan penuh ekspresi. Menghadirkan karakter setiap anggota dalam satu komposisi ilustratif sebagai bentuk apresiasi dan dokumentasi kebersamaan."><div class="ph" style="--c:#33312d;--r:4/3"><span>UPC Plastic Team</span><img src="images/design/upc-plastic-team.jpg" alt="UPC Plastic Team" width="1061" height="1500" loading="lazy" onerror="this.remove()"></div><figcaption>UPC Plastic Team<small>Caricature Illustration</small></figcaption></figure>
+<figure class="work" data-k="caricature-illustration" data-d="Ilustrasi kolektif bertema pernikahan dengan latar lingkungan perusahaan. Menggabungkan storytelling personal, karakter chibi, dan identitas korporat dalam karya yang bersifat personal dan memorable."><div class="ph" style="--c:#33312d;--r:4/3"><span>UPC HR &amp; GA Team</span><img src="images/design/upc-hr-ga-team.jpg" alt="UPC HR &amp; GA Team" width="1500" height="901" loading="lazy" onerror="this.remove()"></div><figcaption>UPC HR &amp; GA Team<small>Caricature Illustration</small></figcaption></figure>
+<figure class="work" data-k="infographic-design" data-d="Infografis bertema energi berkelanjutan yang menerjemahkan informasi kompleks menjadi narasi visual yang lebih mudah dipahami. Memanfaatkan ilustrasi 3D, ikon, dan tipografi dinamis untuk mengomunikasikan komitmen lingkungan."><div class="ph" style="--c:#33312d;--r:4/3"><span>Pertamina – Energi untuk Generasi</span><img src="images/design/pertamina-energi-untuk-generasi.jpg" alt="Pertamina – Energi untuk Generasi" width="1280" height="1920" loading="lazy" onerror="this.remove()"></div><figcaption>Pertamina – Energi untuk Generasi<small>Infographic Design</small></figcaption></figure>
+<figure class="work" data-k="advertising-campaign" data-d="Poster promosi layanan transportasi dengan pendekatan visual yang menonjolkan perjalanan dan kenyamanan. Menggabungkan komposisi kendaraan, lanskap, dan pesan promosi untuk membangun daya tarik sekaligus mendorong respons pemesanan."><div class="ph" style="--c:#33312d;--r:4/3"><span>Banyumas Trans</span><img src="images/design/banyumas-trans.jpg" alt="Banyumas Trans" width="1080" height="1350" loading="lazy" onerror="this.remove()"></div><figcaption>Banyumas Trans<small>Advertising Campaign</small></figcaption></figure>
+<figure class="work" data-k="ui-design" data-d="Desain antarmuka login perangkat lunak POS dengan fokus pada kejelasan akses dan identitas produk. Menggabungkan elemen visual perangkat kasir, tipografi sederhana, dan aksen warna untuk menciptakan tampilan fungsional."><div class="ph" style="--c:#33312d;--r:4/3"><span>LifaPOS</span><img src="images/design/lifapos.jpg" alt="LifaPOS" width="558" height="315" loading="lazy" onerror="this.remove()"></div><figcaption>LifaPOS<small>UI Design (Apps &amp; Software)</small></figcaption></figure>
+<figure class="work" data-k="digital-imaging" data-d="Eksplorasi digital imaging surealis yang menggabungkan objek sehari-hari, arsitektur unik, dan aktivitas skateboard. Menghadirkan komposisi imajinatif dengan perspektif tidak konvensional dan sentuhan humor visual."><div class="ph" style="--c:#33312d;--r:4/3"><span>Banana Skate Playground</span><img src="images/design/banana-skate-playground.jpg" alt="Banana Skate Playground" width="847" height="1080" loading="lazy" onerror="this.remove()"></div><figcaption>Banana Skate Playground<small>Digital Imaging</small></figcaption></figure>
+</div>
+</section>
+<!-- GANTI: email dan akun sosialmu -->
+</div></main>
+<footer><div class="wrap">© 2026 PORTFOLIO RANDY VASELA</div></footer>
 <script>
-(()=>{
-const P='assets/event3d/';
-// [judul, thumbnail, file video (kalau ada)]
-const items=[
- ['Urban Fest 2027, presentasi','urbanfest-panggung','urbanfest'],
- ['Wedding Sunda, presentasi','wedding','wedding'],
- ['Urban Fest 2027, denah','urbanfest-denah'],
- ['Urban Fest 2027, isometrik','urbanfest-isometrik'],
- ['Urban Fest 2027, panggung utama','urbanfest-panggung'],
- ['Wedding Sunda, area akad','wedding'],
- ['Wedding Sunda, gapura dan pelaminan','wedding-detail']
-];
-const root=document.querySelector('.gal'),grid=root.querySelector('.grid'),dlg=root.querySelector('dialog'),view=root.querySelector('.view');
-items.forEach(([title,img,vid])=>{
-  const b=document.createElement('button');
-  b.className='item';b.dataset.tags=vid?'3d video':'3d';
-  b.innerHTML=`<img loading="lazy" src="${P}${img}.jpg" alt="${title}"><b>${title}</b><small>${vid?'3D Visualization, Video':'3D Visualization'}</small>`;
-  b.onclick=()=>{
-    view.innerHTML=vid?`<video controls autoplay playsinline src="${P}${vid}.mp4"></video>`:`<img src="${P}${img}.jpg" alt="${title}">`;
-    dlg.showModal();
-  };
-  grid.append(b);
-});
-root.querySelector('.close').onclick=()=>dlg.close();
-dlg.onclose=()=>view.innerHTML='';
-root.querySelectorAll('.filter button').forEach(f=>f.onclick=()=>{
-  root.querySelectorAll('.filter button').forEach(x=>x.setAttribute('aria-pressed',x===f));
-  grid.querySelectorAll('.item').forEach(i=>i.hidden=f.dataset.f!=='all'&&!i.dataset.tags.split(' ').includes(f.dataset.f));
-});
+(function(){var b=document.getElementById('theme-toggle');if(!b)return;
+var r=document.documentElement,m=matchMedia('(prefers-color-scheme: dark)');
+function cur(){return r.dataset.theme||(m.matches?'dark':'light')}
+function sync(){var d=cur()==='dark';b.dataset.mode=d?'dark':'light';b.setAttribute('aria-label',d?'Ganti ke mode terang':'Ganti ke mode gelap')}
+b.addEventListener('click',function(){var n=cur()==='dark'?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}sync()});
+if(m.addEventListener)m.addEventListener('change',sync);
+sync();requestAnimationFrame(function(){requestAnimationFrame(function(){b.classList.add('ready')})})})();
+</script>
+<script>
+(function(){
+var els=[].slice.call(document.querySelectorAll('.reveal'));
+if(!els.length||!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var io=new IntersectionObserver(function(es){es.forEach(function(e){var el=e.target;
+ if(e.isIntersecting){el.classList.add('is-in');el.classList.remove('is-out')}
+ else{el.classList.remove('is-in');el.classList.toggle('is-out',e.boundingClientRect.top<(e.rootBounds?e.rootBounds.top:0))}})},{rootMargin:'-8% 0px -8% 0px',threshold:.15});
+els.forEach(function(el){io.observe(el)});
+})();
+</script>
+<script>
+document.querySelector('.filters').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+this.querySelectorAll('button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+document.querySelectorAll('.work').forEach(function(w){w.hidden=!!b.dataset.f&&w.dataset.k!==b.dataset.f})});
+</script>
+<dialog id="pv" aria-labelledby="pv-t">
+<button type="button" class="pv-x" aria-label="Tutup">×</button>
+<button type="button" class="pv-n pv-prev" aria-label="Sebelumnya">‹</button>
+<button type="button" class="pv-n pv-next" aria-label="Berikutnya">›</button>
+<article><div class="pv-media"></div><div class="pv-info"><h2 id="pv-t"></h2><span class="pv-tag"></span><p></p><div class="pv-act"><button type="button" class="pv-like" aria-pressed="false" aria-label="Suka">♥</button><a href="https://www.instagram.com/randyvasela/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a><a href="https://www.behance.net/randyvaselaa" target="_blank" rel="noopener" aria-label="Behance" title="Behance"><i class="fa-brands fa-behance" aria-hidden="true"></i></a><a href="https://www.linkedin.com/in/randyvaselaa/" target="_blank" rel="noopener" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a><a href="https://wa.me/6289655494770" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a></div></div></article>
+</dialog>
+<style>
+#pv{width:100%;height:100%;max-width:100%;max-height:100%;margin:0;padding:3.5rem 4rem;border:0;background:transparent;color:var(--ink);overflow:auto}
+#pv::backdrop{background:#000a;backdrop-filter:blur(8px)}
+#pv article{max-width:760px;margin:0 auto;background:var(--bg);border-radius:12px;overflow:hidden}
+.pv-media .ph{position:relative;display:grid;place-items:center;background:var(--c);color:#fff;aspect-ratio:4/3;font-size:1.5rem}
+.pv-media .ph:has(img){aspect-ratio:auto;min-height:12rem}
+.pv-media img{display:block;width:100%;height:auto;position:relative;z-index:1}
+.pv-info{padding:1.5rem}.pv-info h2{margin:0 0 .75rem;font-size:1.5rem}
+.pv-tag{display:inline-block;padding:.1rem .9rem;border:2px solid var(--muted);border-radius:99px;font-size:.85rem}
+.pv-act{display:flex;flex-wrap:wrap;gap:.75rem}
+.pv-act>*,.pv-x,.pv-n{display:grid;place-items:center;width:2.75rem;height:2.75rem;border-radius:50%;border:0;background:var(--brand-white);color:#0a1f3d;font:800 1.2rem var(--display);text-decoration:none;cursor:pointer}
+.pv-act>*{border:2px solid var(--muted)}
+.pv-like[aria-pressed="true"]{background:var(--brand-red);color:#fff}
+.pv-x{position:fixed;top:.75rem;right:.75rem;font-size:1.5rem}
+.pv-n{position:fixed;top:50%;left:.75rem;font-size:1.75rem}.pv-next{left:auto;right:.75rem}
+.pv-n:disabled{opacity:.3;cursor:default}
+.work{cursor:pointer}
+@media (max-width:640px){#pv{padding:4rem .75rem 5rem}.pv-n{top:auto;bottom:1rem;left:1rem}.pv-next{left:auto;right:1rem}}
+</style>
+<script>
+(function(){
+var d=document.getElementById('pv'),q=function(s){return d.querySelector(s)},all=[].slice.call(document.querySelectorAll('.work')),list=[],i=0,like=q('.pv-like');
+function key(){return 'like:'+list[i].querySelector('figcaption').firstChild.textContent}
+function show(){var w=list[i],t=w.querySelector('figcaption').firstChild.textContent,c=w.querySelector('small').textContent,on=false;
+q('#pv-t').textContent=t;q('.pv-tag').textContent=c;q('.pv-info p').textContent=w.dataset.d||'Karya '+c+': '+t+'.';
+var m=w.querySelector('.ph').cloneNode(true);q('.pv-media').replaceChildren(m);
+try{on=localStorage.getItem(key())==='1'}catch(e){}like.setAttribute('aria-pressed',on);
+d.querySelectorAll('.pv-n').forEach(function(b){b.disabled=list.length<2});d.scrollTop=0}
+function go(n){if(list.length<2)return;i=(i+n+list.length)%list.length;show()}
+function open(w){list=all.filter(function(x){return x.dataset.k===w.dataset.k});i=list.indexOf(w);show();d.showModal();document.body.style.overflow='hidden'}
+all.forEach(function(w){w.tabIndex=0;w.setAttribute('role','button');w.addEventListener('click',function(){open(w)});w.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();open(w)}})});
+q('.pv-x').onclick=function(){d.close()};q('.pv-prev').onclick=function(){go(-1)};q('.pv-next').onclick=function(){go(1)};
+like.onclick=function(){var on=like.getAttribute('aria-pressed')!=='true';like.setAttribute('aria-pressed',on);try{localStorage.setItem(key(),on?'1':'0')}catch(e){}};
+d.addEventListener('click',function(e){if(e.target===d)d.close()});
+d.addEventListener('close',function(){document.body.style.overflow=''});
+d.addEventListener('keydown',function(e){if(e.key==='ArrowLeft')go(-1);if(e.key==='ArrowRight')go(1)});
 })();
 </script>
 </body>
